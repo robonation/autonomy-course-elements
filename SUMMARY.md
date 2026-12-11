@@ -1,7 +1,6 @@
 # Table of contents
 
-* [Underwater Magnetically Activated Light Build Guide](README.md)
-* [Competition Course Element Build Guides](competition-course-element-build-guides/README.md)
+* [Competition Course Element Build Guides](README.md)
   * [Audible Alert Horn](competition-course-element-build-guides/audible-alert-horn/README.md)
     * [Audible Alert Horn Build Guide](competition-course-element-build-guides/audible-alert-horn/audible-alert-horn-build-guide.md)
   * [Light Node with Magnetometer](competition-course-element-build-guides/light-node-with-magnetometer/README.md)
@@ -18,3 +17,5 @@
     * [Pipeline Build Guide](competition-course-element-build-guides/pipeline/pipeline-build-guide.md)
   * [RoboBuoy](competition-course-element-build-guides/robobuoy/README.md)
     * [RoboBuoy Build Guide](competition-course-element-build-guides/robobuoy/robobuoy-build-guide.md)
+* [Archived Build Guides and Elements](archived-build-guides-and-elements/README.md)
+  * [Underwater Magnetically Activated Light Build Guide](archived-build-guides-and-elements/underwater-magnetically-activated-light-build-guide.md)

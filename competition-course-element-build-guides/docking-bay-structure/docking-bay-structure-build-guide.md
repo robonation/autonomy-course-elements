@@ -2,13 +2,13 @@
 
 ### Docks
 
-The docking bays will be constructed of standard JetDock docking cubes, configured to provide three (3) bays in which the USV may dock.&#x20;
+The docking bays will be constructed of standard JetDock docking cubes, configured to provide three (3) bays in which the USV may dock.
 
 <img src="../../.gitbook/assets/unknown (11).png" alt="" height="391" width="599">
 
 ### Docking Bay Structure
 
-There may be a structure in the dock bay(s) representing a building with two (2) windows, each with a water collection system and LED panel.&#x20;
+There may be a structure in the dock bay(s) representing a building with two (2) windows, each with a water collection system and LED panel.
 
 A standard 16x16 RGB LED Matrix is used for the illumination of the windows. At the base of each structure, facing into the bay there will be a [Color Indicator](../color-indicator/color-indicator-build-guide.md).
 
@@ -24,17 +24,23 @@ Use the following as a guide for building the frame of the Docking Bay Structure
 
 <img src="../../.gitbook/assets/file.excalidraw (44).svg" alt="" class="gitbook-drawing">
 
+&#x20;
+
 <img src="../../.gitbook/assets/file.excalidraw (45).svg" alt="" class="gitbook-drawing">
 
+&#x20;
+
 <img src="../../.gitbook/assets/file.excalidraw (46).svg" alt="" class="gitbook-drawing">
+
+&#x20;
 
 <img src="../../.gitbook/assets/file.excalidraw (43).svg" alt="" class="gitbook-drawing">
 
 ## Front Panel
 
-The front panel is made of thin, corrugated plastic boards, wood, or vinyl banner material. All dimensions are in millimeters.&#x20;
+The front panel is made of thin, corrugated plastic boards, wood, or vinyl banner material. All dimensions are in millimeters.
 
-NOTE: Color indicator hole may need to be taller if mounting on a wooden frame. Size the hole to fit.&#x20;
+NOTE: Color indicator hole may need to be taller if mounting on a wooden frame. Size the hole to fit.
 
 <figure><img src="../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
 
@@ -48,11 +54,11 @@ NOTE: Color indicator hole may need to be taller if mounting on a wooden frame. 
 
 <img src="../../.gitbook/assets/file.excalidraw (33).svg" alt="" class="gitbook-drawing">
 
-Use two strips of waterproofing tape (4" x width of jug). Place the first piece of tape along the bottom half of the LED panel. Place the second piece of tape on the upper half of the LED panel, overlapping the bottom piece of tape.&#x20;
+Use two strips of waterproofing tape (4" x width of jug). Place the first piece of tape along the bottom half of the LED panel. Place the second piece of tape on the upper half of the LED panel, overlapping the bottom piece of tape.
 
 <img src="../../.gitbook/assets/file.excalidraw (34).svg" alt="" class="gitbook-drawing">
 
-#### Water Collection Specs:&#x20;
+#### Water Collection Specs:
 
 * Activation amount: 200ml
 * Delivery target size: 210 x 280mm
