@@ -1,2 +1,0 @@
-# Light Node with Magnetometer
-

@@ -1,2 +1,0 @@
-# Docking Bay Structure
-
