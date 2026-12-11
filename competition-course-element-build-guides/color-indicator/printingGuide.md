@@ -1,0 +1,21 @@
+- PCTG prints best with a heated enclosure
+- PCTG Colors from 3D Fuel
+  - Grass Green
+  - Fire Engine Red
+  - Brightest White
+- Parts - These parts will fit together and can be manually turned to either color
+  - Red Fins
+  - Base and Green Fins
+  - Lid
+  - Servo Mount
+  - Servo Fin Interface
+- Red fins - print upside down with brim
+- Base and Green Fins - print first layers in white and change filament to green during
+print for the fins
+- File dimensions
+  - Red Fins
+    - 4.55 x 4.55 x 4.72 in
+  - Base and Green Fins
+    - 5.04 x 5.04 x 5.08 in
+  - Lid
+    - 5.04 x 5.04 x 0.45 in
